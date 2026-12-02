@@ -1,0 +1,20 @@
+{
+  "name": "chalice",
+  "package": "chalice",
+  "version": "1.0.0",
+  "title": "مكتبة chalice — تطبيقات بدون خادم على AWS للغة APL",
+  "description": "تطبيقات بدون خادم على AWS. كلمات عربية للغة APL تلف حزمة chalice.",
+  "entry": "chalice_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chalice"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chalice"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chalice"
+}
