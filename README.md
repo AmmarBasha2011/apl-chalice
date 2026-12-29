@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة chalice للغة APL
 
 تطبيقات بدون خادم على AWS. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chalice`.
